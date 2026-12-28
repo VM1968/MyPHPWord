@@ -15,7 +15,7 @@ if ($result) {
      $zip->close();
      //$zip->create($newFile);
      $xml=new Xml();
-     $docx=$xml->document($tempDir);
+     $docx=$xml->document($tempDir,false);
      // $docx=$xml->relations($tempDir);
      // $docx=$xml->parsedocument($tempDir);
 }
